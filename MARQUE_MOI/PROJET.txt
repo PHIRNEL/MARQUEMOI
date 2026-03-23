@@ -1,0 +1,48 @@
+MarqueMoi
+
+Le suivi de présence digital et rapide pour la DGSS
+
+1. Contexte
+Les méthodes traditionnelles de pointage sont lentes et sujettes aux erreurs.
+La DGSS a besoin d’une solution rapide, fiable et moderne pour gérer la présence des fonctionnaires.
+MarqueMoi permet de digitaliser ce processus grâce aux QR codes.
+2. Objectif du projet
+Scanner, marquer, valider : tout se fait en quelques secondes.
+Éliminer les feuilles de présence papier.
+Automatiser l’enregistrement et la génération de rapports.
+Offrir une solution pro et intuitive pour le personnel.
+3. Fonctionnement
+Chaque fonctionnaire possède un QR code unique.
+Il scanne son QR code à l’entrée via smartphone ou tablette.
+Le système :
+Ajoute instantanément son nom et l’heure dans la liste de présence
+Confirme visuellement que la présence est enregistrée
+
+(Démonstration : animation du scan et ajout automatique)
+
+4. Avantages
+✅ Rapide : quelques secondes pour marquer la présence
+✅ Sécurisé : QR code unique par fonctionnaire
+✅ Fiable : réduit les erreurs et les oublis
+✅ Digital : suivi automatique et exportable
+✅ Éco-responsable : zéro papier
+5. Fonctionnalités avancées
+Historique des présences par personne
+Export Excel ou PDF
+Statistiques et rapports automatiques
+Notifications pour absences ou retards
+Compatible smartphone, tablette et PC
+6. Design et interface
+Interface moderne et intuitive
+Couleurs : vert et blanc, identité DGSS
+Effets visuels pour confirmer le scan, rendre l’expérience dynamique
+7. Impact attendu
+Gain de temps pour l’administration
+Suivi précis des présences
+Professionnalisation de la gestion du personnel
+Image moderne et innovante de la DGSS
+8. Conclusion
+
+“MarqueMoi”, c’est la solution jeune, digitale et sécurisée pour gérer la présence des fonctionnaires de la DGSS.
+
+(Prochaine étape : déploiement pilote et formation du personnel)

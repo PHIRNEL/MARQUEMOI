@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarqueMoi - DGSS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>MarqueMoi - DGSS</h1>
+    
+    <div class="scanner-section">
+      <h2>Scanner le QR code</h2>
+      <video id="preview"></video>
+      <p id="status"></p>
+    </div>
+    
+    <div class="presence-section">
+      <h2>Liste de présence</h2>
+      <table id="presenceTable">
+        <thead>
+          <tr>
+            <th>Photo</th>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Poste</th>
+            <th>Heure arrivée</th>
+            <th>Heure départ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Les présences s'afficheront ici -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/instascan/1.0.0/instascan.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
